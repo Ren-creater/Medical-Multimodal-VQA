@@ -1,0 +1,23 @@
+# Core ML / Deep Learning
+torch>=2.6.0
+torchvision>=0.21.0
+transformers>=4.56.1
+peft>=0.10.0
+bitsandbytes>=0.45.3
+accelerate>=1.0.0
+
+# Datasets
+datasets>=3.3.2
+
+# Image processing
+Pillow>=10.0.0
+opencv-python>=4.8.0
+albumentations>=1.4.10
+
+# Evaluation metrics
+rouge-score>=0.1.2
+nltk>=3.8.0
+
+# Utilities
+numpy>=1.24.0
+tqdm>=4.65.0

@@ -1,0 +1,261 @@
+{
+  "checkpoint_dir": "checkpoints/stage2/best",
+  "stage": 2,
+  "datasets": [
+    {
+      "dataset": "vqa-rad",
+      "total_samples": 451,
+      "overall": {
+        "accuracy": 0.5033259423503326,
+        "token_f1": 0.5472665545836277,
+        "bleu1": 0.4028211062607598,
+        "rouge_l": 0.5534453351526522,
+        "clinical_entity_recall": 0.2631578947368421
+      },
+      "closed": {
+        "n_samples": 0,
+        "accuracy": null,
+        "token_f1": null
+      },
+      "open": {
+        "n_samples": 451,
+        "token_f1": 0.5472665545836277,
+        "bleu1": 0.4028211062607598,
+        "rouge_l": 0.5534453351526522,
+        "clinical_entity_recall": 0.2631578947368421
+      },
+      "examples": [
+        {
+          "question": "is there evidence of an aortic aneurysm?",
+          "reference": "yes",
+          "prediction": "no",
+          "answer_type": "OPEN"
+        },
+        {
+          "question": "is there airspace consolidation on the left side?",
+          "reference": "yes",
+          "prediction": "no",
+          "answer_type": "OPEN"
+        },
+        {
+          "question": "is there any intraparenchymal abnormalities in the lung fields?",
+          "reference": "no",
+          "prediction": "no",
+          "answer_type": "OPEN"
+        },
+        {
+          "question": "which side of the heart border is obscured?",
+          "reference": "right",
+          "prediction": "right",
+          "answer_type": "OPEN"
+        },
+        {
+          "question": "where are the kidney?",
+          "reference": "not seen here",
+          "prediction": "right",
+          "answer_type": "OPEN"
+        },
+        {
+          "question": "are the kidneys present in this image?",
+          "reference": "no",
+          "prediction": "yes",
+          "answer_type": "OPEN"
+        },
+        {
+          "question": "is the colon more prominent on the patient's right or left side?",
+          "reference": "left",
+          "prediction": "right",
+          "answer_type": "OPEN"
+        },
+        {
+          "question": "where is the colon most prominent from this view?",
+          "reference": "left",
+          "prediction": "right",
+          "answer_type": "OPEN"
+        },
+        {
+          "question": "is the heart size in this image smaller or larger than if the image was taken ap?",
+          "reference": "smaller",
+          "prediction": "larger",
+          "answer_type": "OPEN"
+        },
+        {
+          "question": "is the liver visible in the image?",
+          "reference": "no",
+          "prediction": "yes",
+          "answer_type": "OPEN"
+        }
+      ]
+    },
+    {
+      "dataset": "path-vqa",
+      "total_samples": 6719,
+      "overall": {
+        "accuracy": 0.6116981693704421,
+        "token_f1": 0.6389514747368797,
+        "bleu1": 0.4195141284767625,
+        "rouge_l": 0.639302292167038,
+        "clinical_entity_recall": 0.2844322344322345
+      },
+      "closed": {
+        "n_samples": 3362,
+        "accuracy": 0.9066032123735871,
+        "token_f1": 0.9066032123735871
+      },
+      "open": {
+        "n_samples": 3357,
+        "token_f1": 0.37090108988892,
+        "bleu1": 0.2275953430001266,
+        "rouge_l": 0.37160324726551525,
+        "clinical_entity_recall": 0.2844322344322345
+      },
+      "examples": [
+        {
+          "question": "what are positively charged, thus allowing the compaction of the negatively charged dna?",
+          "reference": "the histone subunits",
+          "prediction": "histones",
+          "answer_type": "OPEN"
+        },
+        {
+          "question": "how are the histone subunits charged?",
+          "reference": "positively charged",
+          "prediction": "with positive charges",
+          "answer_type": "OPEN"
+        },
+        {
+          "question": "what is showing increased eosinophilia of cytoplasm, and swelling of occasional cells?",
+          "reference": "early (reversible) ischemic injury",
+          "prediction": "the nuclei",
+          "answer_type": "OPEN"
+        },
+        {
+          "question": "does mycobacterium avium infection in a duodenal biopsy from a patient with aids show massive intracellular macrophage infection with acid-fast organisms filamentous and pink in this acid-fast stain preparation?",
+          "reference": "yes",
+          "prediction": "yes",
+          "answer_type": "CLOSED"
+        },
+        {
+          "question": "what shows branching papillae having flbrovascular stalk covered by a single layer of cuboidal cells having ground-glass nuclei?",
+          "reference": "microscopy",
+          "prediction": "microscopic examination",
+          "answer_type": "OPEN"
+        },
+        {
+          "question": "does microscopy show branching papillae having flbrovascular stalk covered by a single layer of cuboidal cells having ground-glass nuclei?",
+          "reference": "yes",
+          "prediction": "yes",
+          "answer_type": "CLOSED"
+        },
+        {
+          "question": "does pbf show branching papillae having flbrovascular stalk covered by a single layer of cuboidal cells having ground-glass nuclei?",
+          "reference": "no",
+          "prediction": "no",
+          "answer_type": "CLOSED"
+        },
+        {
+          "question": "what is involvedd in pathogenesis of two main types of diabetes mellitus?",
+          "reference": "chematic mechanisms",
+          "prediction": "defects in insulin secretion and insulin action",
+          "answer_type": "OPEN"
+        },
+        {
+          "question": "what is chematic mechanisms involved in?",
+          "reference": "pathogenesis of two main types of diabetes mellitus",
+          "prediction": "inflammatory response",
+          "answer_type": "OPEN"
+        },
+        {
+          "question": "is chematic mechanisms involved in pathogenesis of two main types of diabetes mellitus?",
+          "reference": "yes",
+          "prediction": "yes",
+          "answer_type": "CLOSED"
+        }
+      ]
+    },
+    {
+      "dataset": "slake",
+      "total_samples": 1061,
+      "overall": {
+        "accuracy": 0.49293119698397736,
+        "token_f1": 0.5338516572965205,
+        "bleu1": 0.5338668130090373,
+        "rouge_l": 0.5344908233456772,
+        "clinical_entity_recall": 0.6055806938159879
+      },
+      "closed": {
+        "n_samples": 416,
+        "accuracy": 0.6057692307692307,
+        "token_f1": 0.6057692307692307
+      },
+      "open": {
+        "n_samples": 645,
+        "token_f1": 0.4874676099094706,
+        "bleu1": 0.5065572865608048,
+        "rouge_l": 0.48851901328645536,
+        "clinical_entity_recall": 0.5907504363001745
+      },
+      "examples": [
+        {
+          "question": "What modality is used to take this image?",
+          "reference": "CT",
+          "prediction": "X-Ray",
+          "answer_type": "OPEN"
+        },
+        {
+          "question": "Which part of the body does this image belong to?",
+          "reference": "Chest",
+          "prediction": "Abdomen",
+          "answer_type": "OPEN"
+        },
+        {
+          "question": "What is the main organ in the image?",
+          "reference": "Lung, Spinal Cord",
+          "prediction": "Lung",
+          "answer_type": "OPEN"
+        },
+        {
+          "question": "What is the largest organ in the picture?",
+          "reference": "Lung",
+          "prediction": "Lung",
+          "answer_type": "OPEN"
+        },
+        {
+          "question": "Does the picture contain liver?",
+          "reference": "No",
+          "prediction": "No",
+          "answer_type": "CLOSED"
+        },
+        {
+          "question": "Does the picture contain lung?",
+          "reference": "Yes",
+          "prediction": "No",
+          "answer_type": "CLOSED"
+        },
+        {
+          "question": "Does the picture contain heart?",
+          "reference": "No",
+          "prediction": "No",
+          "answer_type": "CLOSED"
+        },
+        {
+          "question": "What diseases are included in the picture?",
+          "reference": "Lung Cancer",
+          "prediction": "Pneumothorax",
+          "answer_type": "OPEN"
+        },
+        {
+          "question": "Is the lung healthy?",
+          "reference": "No",
+          "prediction": "No",
+          "answer_type": "CLOSED"
+        },
+        {
+          "question": "Where is/are the abnormality located?",
+          "reference": "Left Lung, Right",
+          "prediction": "Left Lung, Lower Right",
+          "answer_type": "OPEN"
+        }
+      ]
+    }
+  ]
+}
