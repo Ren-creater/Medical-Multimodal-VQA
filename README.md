@@ -20,7 +20,7 @@ Training uses two stages:
 Medical Image (384x384)
        |
        v
-SigLIP-400M (fp16, LoRA on q_proj, v_proj)
+SigLIP-400M (bfloat16, LoRA on q_proj, v_proj)
        |
        |  output_hidden_states=True
        v
@@ -63,7 +63,7 @@ GatedProjection(1152 → 3072)  →  [B, 144, 3072]   (144 visual tokens)
 
 ```bash
 # Activate the conda environment
-conda activate flow_grpo   # or: source /vol/bitbucket/zr523/miniconda3/etc/profile.d/conda.sh && conda activate flow_grpo
+conda activate med_vqa   # or: source /vol/bitbucket/zr523/miniconda3/etc/profile.d/conda.sh && conda activate med_vqa
 
 # Install missing packages
 pip install rouge-score nltk -q
@@ -148,18 +148,19 @@ Medical-Multimodal-VQA/
 
 ## Results
 
-### Baseline vs Fine-Tuned Performance (Placeholder)
+Evaluated on test splits after Stage 2 training. The SigLIP base model scores 0% on all datasets — it produces embeddings, not text, so it cannot answer questions without the language decoder.
 
-| Dataset | Metric | Baseline (no fine-tune) | Stage 1 only | Stage 1 + 2 (Full) |
-|---------|--------|------------------------|--------------|---------------------|
-| VQA-RAD | Closed Accuracy | ~50-55% | ~55-60% | **72-78%** |
-| VQA-RAD | Open F1 | ~15-20% | ~20-25% | **35-45%** |
-| PathVQA | Closed Accuracy | ~55-60% | ~60-65% | **75-80%** |
-| PathVQA | Open F1 | ~10-15% | ~15-20% | **30-40%** |
-| SLAKE | Closed Accuracy | ~55-60% | ~60-65% | **78-82%** |
-| SLAKE | Open F1 | ~15-20% | ~20-25% | **38-48%** |
+| Dataset | Split | Acc | Token F1 | BLEU-1 | ROUGE-L | CER |
+|---------|-------|-----|----------|--------|---------|-----|
+| VQA-RAD | Overall (451, all open) | 50.3% | 54.7% | 40.3% | 55.3% | 26.3% |
+| PathVQA | Overall (6719) | 61.2% | 63.9% | 42.0% | 63.9% | 28.4% |
+| PathVQA | Closed yes/no (3362) | **90.7%** | — | — | — | — |
+| PathVQA | Open (3357) | — | 37.1% | 22.8% | 37.2% | 28.4% |
+| SLAKE | Overall (1061) | 49.3% | 53.4% | 53.4% | 53.5% | **60.6%** |
+| SLAKE | Closed yes/no (416) | 60.6% | — | — | — | — |
+| SLAKE | Open (645) | — | 48.7% | 50.7% | 48.9% | 59.1% |
 
-*Results are targets based on published baselines for similar architectures (LLaVA-Med, Med-Flamingo).*
+Note: VQA-RAD has no closed questions in its test split (all open-ended). Accuracy on open questions is exact-match after lowercasing.
 
 ## Key Design Decisions
 
